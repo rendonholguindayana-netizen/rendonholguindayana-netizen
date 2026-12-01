@@ -1,16 +1,27 @@
-## Hi there 👋
+# ¡Bienvenido a mi perfil! Soy Dayana Rendon Holguin ✨
 
-<!--
-**rendonholguindayana-netizen/rendonholguindayana-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio el **Técnico Auxiliar en Desarrollo de Software y Apps** en Compuestudio (Medellín) y estoy por comenzar mis prácticas profesionales.
 
-Here are some ideas to get you started:
+Aquí guardo los **proyectos académicos** que he ido construyendo durante mi formación. Con cada uno he reforzado un tema distinto y he aprendido a organizar mejor mi código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Con qué trabajo
+
+| Área | Herramientas |
+|---|---|
+| Programación | Python, JavaScript |
+| Desarrollo web | HTML, CSS |
+| Bases de datos | SQL, PostgreSQL, DBeaver |
+| Análisis de datos | Excel, Power BI |
+| Control de versiones | Git, GitHub |
+
+## Cómo soy
+
+Me describen la disciplina, la atención al detalle y la escucha activa. Me adapto con facilidad al trabajo en equipo y disfruto aprender cosas nuevas.
+
+## Lo que busco
+
+Un espacio de práctica donde pueda aplicar lo aprendido, recibir orientación de un equipo y seguir creciendo como desarrolladora.
+
+## Escríbeme
+
+📧 rendonholguindayana@gmail.com · 📍 Medellín, Colombia
